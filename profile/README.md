@@ -9,7 +9,7 @@ The tool supports a wide range of downloadable content, including hunting reserv
 ## 🔗 Latest Release
 
 - **Version:** `5.0.0.5`
-👉 **[Download the latest release](#)**
+👉 **[Download the latest release](https://github.com/TheHunter-CotW-DLC-Unloccker/.github/releases)**
 
 ---
 
